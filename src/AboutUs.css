@@ -1,5 +1,6 @@
 .about-us-container {
-    width: 1000px;
+    width: 100%;
+    max-width: 600px;
     /* margin: 0 auto; */
     /* padding: 20px; */
     /* background-color: red; */
@@ -15,7 +16,7 @@
   
   .about-us-description {
     font-size: 18px;
-    color: #666;
+    color: #fff;
     margin-bottom: 30px;
     text-align: center;
   }
